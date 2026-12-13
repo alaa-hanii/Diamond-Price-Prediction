@@ -6,7 +6,8 @@ interactive Streamlit web app to try the models live.
 
 **🚀 Live demo:** https://diamond-price-prediction-jzg4fbfcabrmiajle9mkn7.streamlit.app/
 
-![Model comparison](assets/model-comparison.png)
+<img width="1364" height="639" alt="image" src="https://github.com/user-attachments/assets/a9abbb11-7cce-472c-95a1-3f9676a88362" />
+
 
 ## Overview
 
